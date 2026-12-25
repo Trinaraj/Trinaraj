@@ -42,9 +42,9 @@ Optimisation: Symbiotic Organisms Search (SOS), Particle Swarm Optimisation (PSO
 Engineering tools: MATLAB, Simulink
 Data: SQL (PostgreSQL), Power BI, Python basics (NumPy, Pandas, Matplotlib)
 Certifications and training
-HackerRank SQL (Basic): verify certificate
-HackerRank SQL (Intermediate): verify certificate
-HackerRank SQL (Advanced): verify certificate
+HackerRank SQL (Basic):https://www.hackerrank.com/certificates/9aa9a6c81bdb
+HackerRank SQL (Intermediate): https://www.hackerrank.com/certificates/9aa9a6c81bdb
+HackerRank SQL (Advanced): https://www.hackerrank.com/certificates/6eccf6a275f8
 Microsoft Learn: Get started building with Power BI (introductory module, December 2026)
 Industrial training: Airports Authority of India, M.B.B. Airport, Agartala (2023) and NEEPCO, Agartala (2022 to 2023)
 Education
