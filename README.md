@@ -41,11 +41,10 @@ Power systems: load flow analysis, radial distribution networks, EV charging sta
 Optimisation: Symbiotic Organisms Search (SOS), Particle Swarm Optimisation (PSO), Grey Wolf Optimiser (GWO)
 Engineering tools: MATLAB, Simulink
 Data: SQL (PostgreSQL), Power BI, Python basics (NumPy, Pandas, Matplotlib)
-Certifications and training
-HackerRank SQL (Basic):https://www.hackerrank.com/certificates/9aa9a6c81bdb
-HackerRank SQL (Intermediate): https://www.hackerrank.com/certificates/9aa9a6c81bdb
-HackerRank SQL (Advanced): https://www.hackerrank.com/certificates/6eccf6a275f8
-Microsoft Learn: Get started building with Power BI (introductory module, December 2026)
+## Certifications and Training
+- **HackerRank:** [SQL (Basic)](https://www.hackerrank.com/certificates/f8ec06aae9b6) | [SQL (Intermediate)](https://www.hackerrank.com/certificates/9aa9a6c81bdb) | [SQL (Advanced)](https://www.hackerrank.com/certificates/6eccf6a275f8)
+- **Microsoft Learn:** [Get started building with Power BI](https://learn.microsoft.com/en-us/users/20uee021trinarajdas-6164/transcript/7xrn6bgpp3950qj)
+- **Industrial Training:** Airports Authority of India (AAI) and NEEPCO
 Industrial training: Airports Authority of India, M.B.B. Airport, Agartala (2023) and NEEPCO, Agartala (2022 to 2023)
 Education
 M.Tech, Electrical Engineering (Power Systems), NIT Agartala, 2025 to 2027
