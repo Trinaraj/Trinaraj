@@ -1,17 +1,18 @@
 # Hi, I'm Trinaraj Das 👋
 
-M.Tech Electrical Engineering (Power Systems) student at NIT Agartala | Class of 2027
+![Trinaraj Das — M.Tech NIT Agartala, Class of 2027. SQL, Power BI, DAX, Python, PostgreSQL](assets/profile-banner.svg)
 
 Interested in data analytics, business intelligence, power systems and EV infrastructure. I build analytical projects that turn data into measurable business insights using SQL, Power BI and Python.
 
 ## Featured projects
 
-| Project | Tools | Status |
-|---|---|---|
-| [**Home Services Analytics**](https://github.com/Trinaraj/home-services-analytics) | PostgreSQL, Power BI, DAX, Python | Completed |
-| [Music Store Sales Analysis](https://github.com/Trinaraj/Music_Store_Analysis) | PostgreSQL, SQL, pgAdmin 4 | Completed — rebuilt and verified |
-| [E-commerce Sales Dashboard](https://github.com/Trinaraj/Power-Bi_Dashboard_project) | Power BI | 2023 report; rebuild ongoing |
-| ChargeGrid Planner | MATLAB, optimisation, power systems | Ongoing M.Tech research |
+[![Home Services Analytics — 4,870 synthetic bookings, 90.3% completion, 41.2% repeat rate](assets/home-services-card.svg)](https://github.com/Trinaraj/home-services-analytics)
+
+[![Music Store Sales Analysis — advanced SQL and 11 relational tables](assets/music-store-card.svg)](https://github.com/Trinaraj/Music_Store_Analysis)
+
+[![E-commerce Sales Dashboard — Power BI, 2023 historical dashboard](assets/ecommerce-card.svg)](https://github.com/Trinaraj/Power-Bi_Dashboard_project)
+
+## Project details
 
 ### Home Services Analytics — SQL & Power BI
 
